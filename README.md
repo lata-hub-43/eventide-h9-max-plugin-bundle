@@ -62,3 +62,4 @@ Adopt one habit from day one: save a user preset the moment an algorithm sounds 
 Eventide, H9, and H9 Max are trademarks of Eventide Inc. The H9 Max Plugin Bundle is an Eventide product, and this page is an independent write-up. Plugin formats and host behavior vary by host application and version.
 
 <!-- m:5882e53b2a -->
+
